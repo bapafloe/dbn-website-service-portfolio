@@ -1,0 +1,21 @@
+DBN Website Portfolio Modern Version
+
+Open index.html in your browser to preview.
+
+This version includes:
+- More modern design
+- SVG image placeholders
+- Stronger case-study structure
+- Package cards
+- FAQ
+- Client readiness checklist
+- Stronger CTA
+- Mobile responsiveness
+- Navigation and portfolio filters
+
+Before sending to clients, replace:
+- Logo
+- Screenshots
+- Email
+- Booking link
+- Approved project details
